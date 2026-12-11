@@ -2,10 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://pixelpromenade.eu/tags/blog/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
+    <loc>https://pixelpromenade.eu/categories/article/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/intelligence-artificielle/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/intelligence-artificielle/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/posts/la_catastrophe_numerique/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/nouvelles-technologies/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/nouvelles-technologies/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/num%C3%A9rique/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/num%C3%A9rique/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/posts/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/smartphone/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/sobri%C3%A9t%C3%A9/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/sobri%C3%A9t%C3%A9/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/</loc>
+    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/blog/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/chronique/</loc>
@@ -29,15 +71,6 @@
     <loc>https://pixelpromenade.eu/categories/paris/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
-    <loc>https://pixelpromenade.eu/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/posts/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
     <loc>https://pixelpromenade.eu/tags/th%C3%A9%C3%A2tre/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
@@ -49,9 +82,6 @@
   </url><url>
     <loc>https://pixelpromenade.eu/categories/voyage/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/categories/article/</loc>
-    <lastmod>2026-11-26T20:01:22+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/posts/la_question_du_livre_d_occasion/</loc>
     <lastmod>2026-11-26T20:01:22+01:00</lastmod>
@@ -357,9 +387,6 @@
     <lastmod>2026-03-25T19:55:55+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/tags/migraine/</loc>
-    <lastmod>2026-03-25T19:55:55+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/num%C3%A9rique/</loc>
     <lastmod>2026-03-25T19:55:55+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/tags/overdose/</loc>

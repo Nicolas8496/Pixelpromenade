@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Intelligence Artificielle on Pixel Promenade</title>
+    <link>https://pixelpromenade.eu/tags/intelligence-artificielle/</link>
+    <description>Recent content in Intelligence Artificielle on Pixel Promenade</description>
+    <generator>Hugo</generator>
+    <language>fr</language>
+    <lastBuildDate>Fri, 11 Dec 2026 19:59:40 +0100</lastBuildDate>
+    <atom:link href="https://pixelpromenade.eu/tags/intelligence-artificielle/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La catastrophe numérique</title>
+      <link>https://pixelpromenade.eu/posts/la_catastrophe_numerique/</link>
+      <pubDate>Fri, 11 Dec 2026 19:59:40 +0100</pubDate>
+      <guid>https://pixelpromenade.eu/posts/la_catastrophe_numerique/</guid>
+      <description>&lt;p&gt;Alors que les épisodes caniculaires se multiplient et que de manière globale, le dérèglement climatique se fait de plus en plus ressentir, l’explosion du numérique représente un véritable danger supplémentaire pour l’habitabilité humaine de notre planète et semble aujourd’hui difficile à freiner.&#xA;Alors que certains appellent depuis plusieurs décennies à la sobriété numérique et parfois même à la low-tech, le nombre de data centers (nous sommes aujourd’hui à 79,5 millions de serveurs dans le monde, selon Green IT) et d’objets connectés dans les foyers atteint des sommets critiques.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

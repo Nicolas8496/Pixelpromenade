@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Pixel Promenade</description>
     <generator>Hugo</generator>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:56:25 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:59:40 +0100</lastBuildDate>
     <atom:link href="https://pixelpromenade.eu/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La catastrophe numérique</title>
+      <link>https://pixelpromenade.eu/posts/la_catastrophe_numerique/</link>
+      <pubDate>Fri, 11 Dec 2026 19:59:40 +0100</pubDate>
+      <guid>https://pixelpromenade.eu/posts/la_catastrophe_numerique/</guid>
+      <description>&lt;p&gt;Alors que les épisodes caniculaires se multiplient et que de manière globale, le dérèglement climatique se fait de plus en plus ressentir, l’explosion du numérique représente un véritable danger supplémentaire pour l’habitabilité humaine de notre planète et semble aujourd’hui difficile à freiner.&#xA;Alors que certains appellent depuis plusieurs décennies à la sobriété numérique et parfois même à la low-tech, le nombre de data centers (nous sommes aujourd’hui à 79,5 millions de serveurs dans le monde, selon Green IT) et d’objets connectés dans les foyers atteint des sommets critiques.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Esquisse d’une chronique parisienne</title>
       <link>https://pixelpromenade.eu/posts/esquisse_d_une_chronique_parisienne/</link>
