@@ -2,10 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://pixelpromenade.eu/categories/article/</loc>
-    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
+    <loc>https://pixelpromenade.eu/tags/blog/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/chronique/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/francfort/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/humeur/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/humeur/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/lecture/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/litt%C3%A9rature/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/litt%C3%A9rature/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/posts/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/posts/quelques_mots_pour_terminer_l_annee/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/tags/voyage/</loc>
+    <lastmod>2026-12-30T13:32:27+01:00</lastmod>
+  </url><url>
+    <loc>https://pixelpromenade.eu/categories/article/</loc>
     <lastmod>2026-12-11T19:59:40+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/tags/intelligence-artificielle/</loc>
@@ -29,12 +68,6 @@
     <loc>https://pixelpromenade.eu/categories/num%C3%A9rique/</loc>
     <lastmod>2026-12-11T19:59:40+01:00</lastmod>
   </url><url>
-    <loc>https://pixelpromenade.eu/</loc>
-    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/posts/</loc>
-    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
-  </url><url>
     <loc>https://pixelpromenade.eu/tags/smartphone/</loc>
     <lastmod>2026-12-11T19:59:40+01:00</lastmod>
   </url><url>
@@ -44,25 +77,7 @@
     <loc>https://pixelpromenade.eu/categories/sobri%C3%A9t%C3%A9/</loc>
     <lastmod>2026-12-11T19:59:40+01:00</lastmod>
   </url><url>
-    <loc>https://pixelpromenade.eu/tags/</loc>
-    <lastmod>2026-12-11T19:59:40+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/blog/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/categories/chronique/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
     <loc>https://pixelpromenade.eu/posts/esquisse_d_une_chronique_parisienne/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/lecture/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/litt%C3%A9rature/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/categories/litt%C3%A9rature/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/tags/paris/</loc>
@@ -75,9 +90,6 @@
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/th%C3%A9%C3%A2tre/</loc>
-    <lastmod>2026-12-04T07:56:25+01:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/voyage/</loc>
     <lastmod>2026-12-04T07:56:25+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/voyage/</loc>
@@ -135,12 +147,6 @@
     <lastmod>2026-10-28T19:44:04+01:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/categories/%C3%A9criture/</loc>
-    <lastmod>2026-10-23T19:46:50+02:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/tags/humeur/</loc>
-    <lastmod>2026-10-23T19:46:50+02:00</lastmod>
-  </url><url>
-    <loc>https://pixelpromenade.eu/categories/humeur/</loc>
     <lastmod>2026-10-23T19:46:50+02:00</lastmod>
   </url><url>
     <loc>https://pixelpromenade.eu/posts/jours_fauves/</loc>
